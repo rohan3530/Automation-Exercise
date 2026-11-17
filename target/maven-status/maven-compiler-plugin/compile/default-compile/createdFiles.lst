@@ -1,0 +1,4 @@
+com/automationexercise/pages/HomePage.class
+com/automationexercise/utils/ExcelUtils.class
+com/automationexercise/pages/RegistrationPage.class
+com/automationexercise/pages/LoginPage.class
