@@ -6,7 +6,6 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                echo 'Fetching project from GitHub'
                 checkout scm
             }
         }
@@ -23,13 +22,35 @@ pipeline {
             }
         }
 
-        stage('Execute Selenium Tests') {
+        stage('HomePage Tests') {
             steps {
                 sh '''
                     export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
                     export PATH=$JAVA_HOME/bin:/usr/share/maven/bin:$PATH
 
-                    mvn clean test
+                    mvn clean test -Dtest=HomePageTest
+                '''
+            }
+        }
+
+        stage('Login Tests') {
+            steps {
+                sh '''
+                    export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+                    export PATH=$JAVA_HOME/bin:/usr/share/maven/bin:$PATH
+
+                    mvn test -Dtest=LoginTest
+                '''
+            }
+        }
+
+        stage('ContactUs Tests') {
+            steps {
+                sh '''
+                    export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+                    export PATH=$JAVA_HOME/bin:/usr/share/maven/bin:$PATH
+
+                    mvn test -Dtest=ContactUsTest
                 '''
             }
         }
@@ -45,3 +66,4 @@ pipeline {
         }
     }
 }
+

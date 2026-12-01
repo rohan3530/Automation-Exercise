@@ -14,6 +14,7 @@ import com.automationexercise.pages.RegistrationPage;
 import com.automationexercise.utils.ExcelUtils;
 
 public class LoginTest extends BaseTest {
+        
 
     private String filePath = System.getProperty("user.dir")
             + "/TestData/RegistrationData.xlsx";

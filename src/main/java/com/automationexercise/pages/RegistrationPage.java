@@ -27,9 +27,9 @@ public class RegistrationPage {
 
     private By titleMrs = By.xpath("//input[@id='id_gender2']");
 
-    private By nameInput = By.xpath("//input[@id='name']");
+    private By nameInput = By.xpath("//input[@data-qa='name']");
 
-    private By emailInput = By.xpath("//input[@id='email']");
+    private By emailInput = By.xpath("//input[@data-qa='email']");
 
     private By passwordInput = By.xpath("//input[@data-qa='password']");
 
@@ -411,7 +411,7 @@ public void clickCreateAccountButton() {
 public boolean isAccountCreatedMessageDisplayed() {
     return wait.until(
             ExpectedConditions.visibilityOfElementLocated(
-                    By.xpath("//b[text()='Account Created!']")
+                    By.xpath("//b[normalize-space()='Account Created!']")
             )
     ).isDisplayed();    
 }
