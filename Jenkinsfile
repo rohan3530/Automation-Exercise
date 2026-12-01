@@ -21,6 +21,17 @@ pipeline {
                 '''
             }
         }
+        
+        stage('LoginPage Tests') {
+            steps {
+                sh '''
+                    export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+                    export PATH=$JAVA_HOME/bin:/usr/share/maven/bin:$PATH
+
+                    mvn clean test -Dtest=LoginTest
+                '''
+            }
+        }
 
         stage('HomePage Tests') {
             steps {
