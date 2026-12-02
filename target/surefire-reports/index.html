@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">2 methods,   2 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +103,12 @@
                     <div class="method-list-content passed suite-Surefire_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LoginTest" class="method navigator-link" hash-for-method="verifyUserRegistration(Aryan, ronak.mali21@gmail.com, Mr, Abcd@123, 15, January, 1995, Rohan, Mane, Accenture, Sangli, Maha...)">verifyUserRegistration(Aryan, ronak.mali21@gmail.com, Mr, Abcd@123, 15, January, 1995, Rohan, Mane, Accenture, Sangli, Maha...)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyHomePageIsDisplayed">verifyHomePageIsDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyNewUserSignupIsDisplayed">verifyNewUserSignupIsDisplayed</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Surefire_suite -->
@@ -121,15 +126,21 @@
           <div class="suite-Surefire_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">com.automationexercise.tests.LoginTest</span>
+              <span class="class-name">com.automationexercise.tests.HomePageTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="verifyUserRegistration(Aryan, ronak.mali21@gmail.com, Mr, Abcd@123, 15, January, 1995, Rohan, Mane, Accenture, Sangli, Maha...)">
-                  </a> <!-- verifyUserRegistration(Aryan, ronak.mali21@gmail.com, Mr, Abcd@123, 15, January, 1995, Rohan, Mane, Accenture, Sangli, Maha...) -->
-                  <span class="method-name">verifyUserRegistration</span>
-                  <span class="parameters">(Aryan,ronak.mali21@gmail.com,Mr,Abcd@123,15,January,1995,Rohan,Mane,Accenture,Sangli,Maharashtra,Canada,Texas,Dallas,416414,8457154422)</span>
+                  <a name="verifyHomePageIsDisplayed">
+                  </a> <!-- verifyHomePageIsDisplayed -->
+                  <span class="method-name">verifyHomePageIsDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNewUserSignupIsDisplayed">
+                  </a> <!-- verifyNewUserSignupIsDisplayed -->
+                  <span class="method-name">verifyNewUserSignupIsDisplayed</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -145,7 +156,7 @@
 &lt;suite thread-count=&quot;1&quot; name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
   &lt;test thread-count=&quot;1&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.automationexercise.tests.LoginTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.tests.HomePageTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Surefire test --&gt;
 &lt;/suite&gt; &lt;!-- Surefire suite --&gt;
@@ -185,16 +196,20 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(2);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'verifyUserRegistration')
-data.setCell(0, 2, 'com.automationexercise.tests.LoginTest')
-data.setCell(0, 3, 22269);
+data.setCell(0, 1, 'verifyNewUserSignupIsDisplayed')
+data.setCell(0, 2, 'com.automationexercise.tests.HomePageTest')
+data.setCell(0, 3, 1896);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyHomePageIsDisplayed')
+data.setCell(1, 2, 'com.automationexercise.tests.HomePageTest')
+data.setCell(1, 3, 30);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 22 seconds</span>
+              <span class="suite-total-time">Total running time: 1 seconds</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -220,18 +235,30 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.automationexercise.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.automationexercise.tests.HomePageTest</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">verifyUserRegistration(Aryan, ronak.mali21@gmail.com, Mr, Abcd@123, 15, January, 1995, Rohan, Mane, Accenture, Sangli, Maha...)</span>
-                <span class="method-start">5744 ms</span>
+                <span class="method-name">verifyHomePageIsDisplayed</span>
+                <span class="method-start">4582 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">28015 ms</span>
+                <span class="method-start">4613 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">4683 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyNewUserSignupIsDisplayed</span>
+                <span class="method-start">8263 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">10160 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

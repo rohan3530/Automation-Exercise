@@ -73,3 +73,5 @@ Test execution results are generated using TestNG and Maven Surefire reports.
 
 ## Author
 Automation Testing Project
+
+Automatic Jenkins Build Trigger Testing
