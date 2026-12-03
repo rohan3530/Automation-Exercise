@@ -23,19 +23,20 @@ public class ContactUsTest extends BaseTest {
                 filePath, "ContactUs"
         );
 
-        Object[][] contactData = new Object[data.length][3];
+        Object[][] contactData = new Object[data.length][4];
 
         for (int i = 0; i < data.length; i++) {
             contactData[i][0] = data[i][0]; //Name
             contactData[i][1] = data[i][1]; //Email
             contactData[i][2] = data[i][2]; //Subject
+            contactData[i][3] = data[i][3]; //Message
         }
 
         return contactData;
     }
 
     @Test(dataProvider = "contactUsData")
-    public void verifyContactUsFields(String name, String email, String subject) {
+    public void verifyContactUsFields(String name, String email, String subject, String message) {
 
         ContactUsPage contactUsPage = new ContactUsPage(driver);
 
@@ -76,6 +77,16 @@ public class ContactUsTest extends BaseTest {
                 contactUsPage.getSubject(),
                 subject,
                 "Subject field value does not match!"
+        );
+
+        // Enter Message
+        contactUsPage.enterMessage(message);
+
+        // Verify Message
+        Assert.assertEquals(
+                contactUsPage.getMessage(),
+                message,
+                "Message field value does not match!"
         );
     }
 }

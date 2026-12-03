@@ -32,6 +32,9 @@ public class ContactUsPage {
     
     private By subjectField =
         By.xpath("//input[@data-qa='subject']");
+    
+    private By messageField =
+        By.xpath("//textarea[@data-qa='message']");
 
 
 // Click Contact Us button
@@ -81,5 +84,14 @@ public String getSubject() {
     return driver.findElement(subjectField).getAttribute("value");
 }
 
+//Message Field
+public void enterMessage(String message) {
+    wait.until(ExpectedConditions.visibilityOfElementLocated(messageField))
+            .sendKeys(message);
+}
+
+public String getMessage() {
+    return driver.findElement(messageField).getAttribute("value");      
+}
 
 }
